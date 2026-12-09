@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.18.1 — 2026-12-09
+
+### Fixed
+- **States in the dashboard's language.** Valves, lawn mowers and cameras now show their state in the dashboard's language too (open/closed, mowing/docked, recording/live), instead of falling back to Home Assistant's language.
+
 ## 1.18.0 — 2026-11-06
 
 ### Added
