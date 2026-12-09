@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.18.5 — 2026-12-09
+
+### Changed
+- **Camera carousel on phones.** On the Cameras page, the camera list under the player is now one streaming-style horizontal row you swipe sideways, instead of a grid extending down the page. Wider screens keep the previous layout.
+
 ## 1.18.4 — 2026-12-09
 
 ### Changed
