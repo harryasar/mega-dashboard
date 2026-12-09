@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.18.6 — 2026-12-09
+
+### Changed
+- **Camera strip on phones.** The mobile camera list under the player now matches the *Recent detections* strip: compact 172×97 thumbnails in one sideways-scrolling row. Wider screens keep the previous layout.
+
 ## 1.18.5 — 2026-12-09
 
 ### Changed
