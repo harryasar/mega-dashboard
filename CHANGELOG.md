@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.18.4 — 2026-12-09
+
+### Changed
+- **Faster, calmer scrolling on phones.** Quick tiles now come right after the top bar on the phone Overview, the last content clears the floating button, card shadows and press effects are lighter, and the Studio pauses its heavy overlay scanning while you scroll.
+- **Less background work.** The home status is calculated once and cached briefly instead of scanning every Home Assistant state for each template, cameras no longer preload live video, and 3D-map animations pause off-screen.
+
 ## 1.18.3 — 2026-12-09
 
 ### Fixed
