@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.18.3 — 2026-12-09
+
+### Fixed
+- **Phone dialogs and menus.** Error dialogs no longer stay hidden when the launcher is hidden or shrink to the map edit button, the Studio **More** menu scrolls so its last actions are reachable, and dialogs fit the screen when the editor is scaled up.
+- **Studio on narrow phones.** The dock and editor bar fit small screens, the hint no longer overlaps the device bar, invisible zone labels no longer intercept taps, fields avoid iOS focus zoom, and opening a window no longer pops up the keyboard by itself.
+- **Top-bar labels on phones.** The *icons only* and *active only* label settings are respected on phones too.
+
 ## 1.18.2 — 2026-12-09
 
 ### Changed
