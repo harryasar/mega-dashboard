@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.18.7 — 2026-12-09
+
+### Fixed
+- **Dashboard update notice.** The “dashboard can be updated” notice is no longer blocked by the new-devices check, transient check failures are retried, and manually changed modules no longer silently hide a new layout — the notice now warns that they will return to their defaults.
+
 ## 1.18.6 — 2026-12-09
 
 ### Changed
