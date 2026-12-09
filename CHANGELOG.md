@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.18.2 — 2026-12-09
+
+### Changed
+- **Easier with touch, keyboard and screen readers.** Icon buttons and form fields now have proper names, switches and selected states are announced, keyboard focus is visible, dialogs keep focus inside and return it afterwards, and messages are announced — warnings and errors stay on screen longer.
+- **Clearer confirmations.** Delete, save and close questions now use Mega Dashboard dialogs with named actions instead of browser popups.
+- **Phone polish.** Larger touch targets, the Studio dock and panels respect the safe area, secondary text is larger and clearer, top-bar labels no longer shrink to 8.5 px, and reduced-motion settings are respected.
+
 ## 1.18.1 — 2026-12-09
 
 ### Fixed
