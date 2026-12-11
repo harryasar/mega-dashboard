@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.18.8 — 2026-12-11
+
+### Changed
+- **Radiator / TRV cards for tablets.** Quick temperature buttons from 18° to 30° set the target in one tap (turning the TRV on first if needed), with larger ± controls, a clearer target display, and valve position and battery when available.
+- **Current TRV entities after a gateway change.** If a saved Climate module points to old or missing gateway entities, it is regenerated with the current radiator and air-conditioner entities found in Home Assistant. Battery and valve sensors are also matched by entity name when they are not on the same device.
+
 ## 1.18.7 — 2026-12-09
 
 ### Fixed
