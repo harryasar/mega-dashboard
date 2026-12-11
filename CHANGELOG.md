@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.18.9 — 2026-12-11
+
+### Changed
+- **Cascade page animation.** When you switch pages, the zones now enter one after another with a short fade-and-rise (opacity and transform only), so navigation feels fluid instead of snapping. It works right after updating, respects reduced-motion, and never hides content if anything goes wrong.
+- **Sliding navigation pill.** The top bar and side rail now use a new `mega-nav` card: the active section highlight glides behind the buttons and starts moving the moment you tap, before the page changes. Groups, “More”, external links, phone layout and keyboard navigation are unchanged. This needs a dashboard regeneration (“Update dashboard”) to appear, because the top bar is generated; manually changed tab buttons return to the generated layout.
+
 ## 1.18.8 — 2026-12-11
 
 ### Changed
