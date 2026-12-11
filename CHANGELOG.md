@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.19.0 — 2026-12-11
+
+### Added
+- **Smart suggestions.** The dashboard now notices obvious things and offers a one-tap fix: an air conditioner and a radiator in the same room chasing the same temperature (it suggests dropping the radiator to a base temperature), a room below target with its radiator off, and an open window while heating runs. Suggestions are offers only, never automatic actions; at most two at a time, dismissed ones stay hidden for 24 hours. They rely on devices having an area in Home Assistant — without an area, the rule stays silent.
+- **Quick actions on long press.** Holding a card with an entity (light, climate, camera, cover, lock) opens a small action menu. On cards that already have their own hold action (such as more-info), the two may overlap — please report if that gets in the way.
+- **Haptic feedback.** A short vibration on phones/tablets when you toggle or act, with a setting to turn it off.
+
+### Changed
+- **Faster on every screen — desktop, tablet and phone.** Sections below the fold render when you approach them (`content-visibility`), including on older and hand-made dashboards without regeneration; camera sections stay live off-screen. Status counters are cached longer and shared, navigation icons warm up quietly in idle time, and large-area blur is lighter on narrow/touch screens.
+- **Smoother and calmer.** Softer press feedback with the same easing as the page cascade (hover on desktop, touch on tablet/phone), skeleton blocks if a page takes a moment to build, quieter section headings, more readable secondary text, tabular numbers that no longer dance, and values that roll gently to their new reading on small changes. Reduced-motion is respected throughout.
+
 ## 1.18.10 — 2026-12-11
 
 ### Fixed
