@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.18.10 — 2026-12-11
+
+### Fixed
+- **Cascade page animation actually cascades.** The zones are now read from where Home Assistant keeps card configuration (`_config`), so the staggered fade-and-rise from 1.18.9 really runs zone by zone instead of fading the whole page at once. Dashboards from older generations without zone markers cascade their page sections instead (the top bar stays put), and the animation is slightly more pronounced.
+
 ## 1.18.9 — 2026-12-11
 
 ### Changed
