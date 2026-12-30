@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://mega-dashboard.eu/#install"><img src="https://img.shields.io/badge/Home%20Assistant-app-41BDF5.svg?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Home Assistant app"></a>
-  <img src="https://img.shields.io/badge/version-1.19.1-blue.svg?style=for-the-badge" alt="1.19.1">
+  <img src="https://img.shields.io/badge/version-1.19.2-blue.svg?style=for-the-badge" alt="1.19.2">
   <img src="https://img.shields.io/badge/Home_Assistant-2024.10%2B-03A9F4?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Home Assistant 2024.10+">
   <a href="https://buymeacoffee.com/harryasarz"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00.svg?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 </p>
@@ -229,6 +229,8 @@ Any `picture-elements` card with a picture works as a map.
 1. Prepare a picture of your home from above — a floor plan or a 3D render (PNG, JPG or WebP). A second, darker picture for the night is optional.
 2. In the editor: **New card → 3D map / floor plan**, upload the picture and press **Save**.
 3. Select the map and press **Points and devices**. Add devices from Home Assistant and drag them into place.
+In **Points** mode every point is shown the way it looks on the dashboard — custom icons included — so you see what you are moving. Drag the corner handle of the selected point (or the **Size** slider) to make its icon bigger or smaller, and use **Own icon** in the side panel to upload your own PNG/JPG/WebP/SVG or paste an image address for any point.
+
 4. On the **Animations** tab, add light glows and air-conditioner or radiator animations. On **Map** you swap the day and night pictures.
 5. Press **Save** in the map editor.
 

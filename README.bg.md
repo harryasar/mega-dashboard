@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://mega-dashboard.eu/#install"><img src="https://img.shields.io/badge/Home%20Assistant-app-41BDF5.svg?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Приложение за Home Assistant"></a>
-  <img src="https://img.shields.io/badge/version-1.19.1-blue.svg?style=for-the-badge" alt="1.19.1">
+  <img src="https://img.shields.io/badge/version-1.19.2-blue.svg?style=for-the-badge" alt="1.19.2">
   <img src="https://img.shields.io/badge/Home_Assistant-2024.10%2B-03A9F4?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Home Assistant 2024.10+">
   <a href="https://buymeacoffee.com/harryasarz"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00.svg?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 </p>
@@ -229,6 +229,8 @@ Container и Core нямат магазин за приложения, зато�
 1. Приготви картина на дома отгоре — план или 3D изображение (PNG, JPG или WebP). По желание и втора, по-тъмна картина за нощта.
 2. В редактора: **Нова карта → 3D карта / план**, качи картината и натисни **Запази**.
 3. Избери картата и натисни **Точки и устройства**. Добави устройства от Home Assistant и ги премести на място.
+В режим **Точки** всяка точка се вижда както на таблото — включително custom иконите — за да знаеш какво местиш. Влачи дръжката в ъгъла на избраната точка (или плъзгача **Размер**), за да уголемиш/намалиш иконата, а от **Своя икона** в страничния панел качи своя PNG/JPG/WebP/SVG или сложи адрес на картинка за всяка точка.
+
 4. В раздел **Анимации** слагаш светлини и анимации за климатик или радиатор. В **Карта** сменяш картините за ден и нощ.
 5. Натисни **Запази** в редактора на картата.
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.19.2 — 2026-12-30
+
+### Added
+- **Every icon visible in the map editor.** In the 3D floor-plan editor, *Points* mode now renders every point the way it looks on the dashboard — button-card custom fields and templates, state icons, badges and labels, images and unknown custom cards — not only hand-made lamp icons, so you always see what you are moving.
+- **Resize icons on the map.** The selected point has a corner handle: drag out to make the icon bigger, in to make it smaller, with a *Size* slider in the side panel for every point type.
+- **Your own icon.** Any point can get a custom icon: upload a PNG/JPG/WebP/SVG or paste an image address. It is stored in the dashboard configuration itself, shows immediately in *Points* mode, and can be removed to return to the previous look.
+
 ## 1.19.1 — 2026-12-30
 
 ### Fixed
