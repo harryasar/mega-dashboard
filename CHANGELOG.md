@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.19.3 — 2026-12-30
+
+### Fixed
+- **Map editor selection handle.** The resize circle in *Points* mode now appears immediately when you press an icon, without having to move it first, and it keeps a constant size while the icon itself grows or shrinks. The selection frame is visible again and also keeps a constant thickness.
+
 ## 1.19.2 — 2026-12-30
 
 ### Added
