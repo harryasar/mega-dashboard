@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.19.1 — 2026-12-30
+
+### Fixed
+- **Custom icons in the map editor.** In the 3D floor-plan editor, the *Points* mode now shows the actual custom SVG/image icon of a point (for example a hand-made lamp) instead of only a name label, so you can see what you are moving. The name appears on hover/selection and dragging works as before.
+
 ## 1.19.0 — 2026-12-11
 
 ### Added
