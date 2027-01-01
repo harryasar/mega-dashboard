@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.19.4 — 2027-01-01
+
+### Fixed
+- **Custom pages preserved on update.** Manually added views outside the Studio (such as custom clock/screensaver views) are now preserved and registered as manual pages during dashboard updates, new-device rebuilds and Studio edits instead of being dropped.
+
 ## 1.19.3 — 2026-12-30
 
 ### Fixed
